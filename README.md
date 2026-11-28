@@ -6,6 +6,8 @@ The module changes no storefront behaviour of its own. It adds interception plug
 
 Product page: [Magento 2 Performance Debugger](https://kishansavaliya.com/magento-2-performance-debugger.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Records per-request events of the kinds `controller`, `layout`, `block`, `observer` and `query`, each with duration in milliseconds, a label, a source and optional metadata (template, class, output bytes, SQL fingerprint, redacted bind values, call site).
