@@ -229,7 +229,7 @@ Disabling the module leaves the tables `panth_perf_run` and `panth_perf_run_even
 ## Support
 
 - Product page: [Magento 2 Performance Debugger](https://kishansavaliya.com/magento-2-performance-debugger.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-performance-debugger/issues)
 
