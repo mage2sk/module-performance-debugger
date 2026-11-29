@@ -2,7 +2,7 @@
     "name": "mage2kishan/module-performance-debugger",
     "description": "Production-grade Magento 2 frontend performance debugger and profiler. Tracks block render time, observers, plugins, layout XML, DI resolution, DB queries (slow + duplicate + N+1), memory, and full page timeline. Surfaces a floating storefront toolbar with bottleneck detection, severity scoring, suggested fixes and estimated savings. Supports XLS + PDF report export and per-collector toggles.",
     "type": "magento2-module",
-    "version": "1.1.4",
+    "version": "1.1.5",
     "license": "MIT",
     "keywords": [
         "magento2",
@@ -30,7 +30,7 @@
         }
     ],
     "require": {
-        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0",
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
         "mage2kishan/module-core": "^1.0",
         "magento/framework": "^103.0",
         "magento/module-backend": "^102.0",
